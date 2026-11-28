@@ -8,7 +8,9 @@
   "qty": 100,
   "p_model": 96.9,
   "lead": "d1",
-  "status": "open",
-  "ts_open": "2026-11-28T00:36:25+00:00"
+  "status": "sold",
+  "ts_open": "2026-11-28T00:36:25+00:00",
+  "sell_bid": 89,
+  "sold_qty": 100
  }
 ]
