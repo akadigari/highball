@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "city": "mia",
+  "event_date": "2026-12-03",
+  "ticker": "KXHIGHMIA-26DEC03-B83.5",
+  "ask": 16,
+  "vwap": 16,
+  "qty": 100,
+  "p_model": 45.9,
+  "lead": "d1",
+  "status": "open",
+  "ts_open": "2026-12-03T02:07:56+00:00"
+ },
+ {
+  "city": "okc",
+  "event_date": "2026-12-03",
+  "ticker": "KXHIGHTOKC-26DEC03-T66",
+  "ask": 27,
+  "vwap": 31,
+  "qty": 85,
+  "p_model": 57.8,
+  "lead": "d1",
+  "status": "open",
+  "ts_open": "2026-12-03T02:07:56+00:00"
+ }
+]
