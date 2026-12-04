@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-04T02:32:13+00:00",
- "opened": 0,
+ "ts": "2026-12-04T04:11:32+00:00",
+ "opened": 1,
  "closed": 0,
  "settled": 0,
  "trained": 0,
- "open_positions": 2,
- "ledger_rows": 340,
+ "open_positions": 3,
+ "ledger_rows": 341,
  "snapshot_days": 136
 }
