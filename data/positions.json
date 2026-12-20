@@ -1,14 +1,1 @@
-[
- {
-  "city": "sea",
-  "event_date": "2026-12-19",
-  "ticker": "KXHIGHTSEA-26DEC19-B46.5",
-  "ask": 15,
-  "vwap": 18,
-  "qty": 100,
-  "p_model": 29.1,
-  "lead": "d1",
-  "status": "open",
-  "ts_open": "2026-12-19T05:19:40+00:00"
- }
-]
+[]
